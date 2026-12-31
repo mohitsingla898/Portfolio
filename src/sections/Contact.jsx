@@ -53,6 +53,26 @@ export default function Contact() {
             </a>
           </li>
           <li>
+            <a href={profile.linkedin} target="_blank" rel="noreferrer">
+              <Icon name="linkedin" size={22} />
+              <span>
+                LinkedIn<small>Mohit Singla</small>
+              </span>
+              <Icon name="out" />
+              <span className="sr-only">(opens in a new tab)</span>
+            </a>
+          </li>
+          <li>
+            <a href={profile.whatsapp} target="_blank" rel="noreferrer">
+              <Icon name="whatsapp" size={22} />
+              <span>
+                WhatsApp<small>+91 94630 58291</small>
+              </span>
+              <Icon name="out" />
+              <span className="sr-only">(opens in a new tab)</span>
+            </a>
+          </li>
+          <li>
             <a href={profile.resume} download>
               <Icon name="cap" size={22} />
               <span>

@@ -28,7 +28,7 @@ const apply = (theme) => {
   listeners.forEach((listener) => listener());
 };
 
-// The new theme opens as a circle from the button that was pressed.
+// The new theme opens as a lamp glow from the button that was pressed.
 export const toggleTheme = (button) => {
   const next = getTheme() === "dark" ? "light" : "dark";
   if (!document.startViewTransition || !window.matchMedia(MOTION_OK).matches) return apply(next);

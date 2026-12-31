@@ -626,6 +626,67 @@ h1 {
   color: var(--soft);
 }
 
+/* Achievements */
+.achievements {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1rem;
+}
+
+.achievement {
+  grid-column: span 2;
+  min-height: 15rem;
+  justify-content: space-between;
+  background:
+    radial-gradient(circle at 100% 0%, color-mix(in srgb, var(--accent) 12%, transparent), transparent 48%),
+    var(--panel);
+}
+
+.achievement:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.achievement:nth-child(5) {
+  grid-column: 4 / span 2;
+}
+
+.achievement__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.achievement__number {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--accent);
+  font-weight: 800;
+}
+
+.achievement__year {
+  padding: 0.35rem 0.65rem;
+  border-radius: 999px;
+  background: var(--panel-high);
+  color: var(--icon);
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+
+.achievement h3 {
+  margin: auto 0 0.75rem;
+  font-size: 1.35rem;
+}
+
+.achievement p {
+  color: var(--soft);
+  line-height: 1.6;
+}
+
 /* Contact */
 .contact {
   position: relative;
@@ -795,6 +856,17 @@ h1 {
   .header__bar {
     width: auto;
   }
+  .achievements {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .achievement,
+  .achievement:nth-child(4),
+  .achievement:nth-child(5) {
+    grid-column: span 1;
+  }
+  .achievement:last-child {
+    grid-column: 1 / -1;
+  }
   .header__name {
     margin-right: auto;
   }
@@ -882,6 +954,15 @@ h1 {
 }
 
 @media (max-width: 36rem) {
+  .achievements {
+    grid-template-columns: 1fr;
+  }
+  .achievement,
+  .achievement:nth-child(4),
+  .achievement:nth-child(5),
+  .achievement:last-child {
+    grid-column: 1;
+  }
   .skills {
     grid-template-columns: 1fr;
   }

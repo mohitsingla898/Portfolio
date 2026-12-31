@@ -2,8 +2,10 @@
 export const profile = {
   name: "Mohit Kumar",
   role: "Software Developer",
-  email: "mohitsingla898@gmail.com",
+  email: "mohitsingla.site@gmail.com",
+  whatsapp: "https://wa.me/919463058291",
   github: "https://github.com/mohitsingla898",
+  linkedin: "https://www.linkedin.com/in/mohit-singla-3ab9ab265/",
   resume: "/Mohit_Kumar_Resume.pdf",
   location: "Mohali, Punjab",
   intro:
@@ -162,10 +164,53 @@ export const timeline = [
     where: "Solitaire Infosys, Mohali",
     points: ["Certified training in software testing."],
   },
+];
+
+export const education = [
   {
-    when: "Graduated 2025",
-    title: "B.Tech, Computer Science Engineering",
-    where: "Chandigarh Group of Colleges, Landran",
-    points: ["CGPA 7.8"],
+    when: "2018",
+    title: "10th",
+    where: "Vidya Bharti School, Mansa, Punjab",
+    points: ["Board: CBSE"],
+  },
+  {
+    when: "2020",
+    title: "12th",
+    where: "Vidya Bharti School, Mansa, Punjab",
+    points: ["Board: CBSE"],
+  },
+  {
+    when: "2021–2025",
+    title: "B.Tech",
+    where: "Chandigarh Group of Colleges (CGC), Landran, Punjab",
+    points: ["Branch: Computer Science Engineering", "CGPA: 7.8"],
+  },
+];
+
+export const achievements = [
+  {
+    year: "2024",
+    title: "Smart India Hackathon",
+    detail: "Participated in the SIH 2024 internal round as part of Team Defence Warriors.",
+  },
+  {
+    year: "Class 9",
+    title: "IMO Gold Medal",
+    detail: "Earned a Gold Medal in the International Mathematics Olympiad by SOF.",
+  },
+  {
+    year: "Class 9",
+    title: "NSO Silver Medal",
+    detail: "Earned a Silver Medal in the National Science Olympiad by SOF.",
+  },
+  {
+    year: "2022",
+    title: "Teachnook Course Completion",
+    detail: "Completed the Teachnook course and received a course completion certificate.",
+  },
+  {
+    year: "Portfolio",
+    title: "5 Full-Stack Projects",
+    detail: "Built five full-stack projects, including Outlease with JWT authentication.",
   },
 ];
