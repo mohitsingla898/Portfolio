@@ -36,19 +36,22 @@ export default function Hero() {
       <div className="hero__text">
         <p className="chip hero__fade">
           <span className="live-dot" />
-          MERN Stack Intern at Bexo.ai
+          <span>Open to Full-Time MERN Roles — Ready to Relocate</span>
         </p>
-        <h1 aria-label={profile.name}>
-          {profile.name.split(" ").map((word) => (
-            <span className="hero__word" key={word} aria-hidden="true">
-              {[...word].map((letter, i) => (
-                <span className="hero__letter" key={i}>
-                  {letter}
-                </span>
-              ))}
-            </span>
-          ))}
-        </h1>
+        <div className="hero__identity hero__fade">
+          <img className="hero__photo" src="/mohit.jpg" alt="Mohit Kumar" />
+          <h1 aria-label={profile.name}>
+            {profile.name.split(" ").map((word) => (
+              <span className="hero__word" key={word} aria-hidden="true">
+                {[...word].map((letter, i) => (
+                  <span className="hero__letter" key={i}>
+                    {letter}
+                  </span>
+                ))}
+              </span>
+            ))}
+          </h1>
+        </div>
         <p className="sr-only">{profile.intro}</p>
         <p className="hero__line hero__fade" aria-hidden="true">
           I work on{" "}
