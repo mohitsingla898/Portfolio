@@ -64,7 +64,7 @@ export const projects = [
     tint: "#1e3a8a",
     image: "/projects/shopease.webp",
     alt: "ShopEase home page with a large banner that says discover more, shop better",
-    link: { label: "Read the code", href: "https://github.com/mohitsingla898/ShopEase" },
+    link: { label: "Visit ShopEase", href: "https://shopease-w5gj.onrender.com/" },
   },
   {
     name: "Job Portal",
@@ -79,7 +79,7 @@ export const projects = [
     tint: "#2563eb",
     image: "/projects/jobportal.webp",
     alt: "Job portal home page with a job search bar above a list of openings",
-    link: { label: "Read the code", href: "https://github.com/mohitsingla898/Django-Job-Portal" },
+    link: { label: "Visit Job Portal", href: "https://mohit-django-jobportal.onrender.com/" },
   },
   {
     name: "Kundli Prediction System",
@@ -92,7 +92,7 @@ export const projects = [
     ],
     stack: ["Python", "Flask", "Swiss Ephemeris"],
     tint: "#9a3412",
-    link: { label: "Read the code", href: "https://github.com/mohitsingla898/AI-Kundli-Prediction-System" },
+    link: { label: "Visit Kundli Prediction System", href: "https://ai-kundli-prediction-system-1.onrender.com/" },
   },
 ];
 
